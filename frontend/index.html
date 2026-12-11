@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JobNest connects job seekers with employers and helps businesses find the right talent.">
+  <meta name="theme-color" content="#5d50d8">
+
+  <title>JobNest | Find Jobs and Hire Talent</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header class="topbar">
+    <a href="#" class="brand" aria-label="JobNest home">
+      <span class="brand-mark">JB</span>
+      <span>JobNest</span>
+    </a>
+
+    <button
+      type="button"
+      class="mobile-menu-toggle"
+      id="mobileMenuToggle"
+      aria-label="Open navigation menu"
+      aria-expanded="false"
+      aria-controls="mainNav"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="mainNav">
+      <a href="#jobs">Find Jobs</a>
+      <a href="#how-it-works">How It Works</a>
+
+      <button type="button" class="btn btn-outline" id="openLogin">
+        Log In
+      </button>
+
+      <button type="button" class="btn btn-primary" id="openRegister">
+        Get Started
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">YOUR NEXT OPPORTUNITY STARTS HERE</span>
+
+        <h1>
+          Find the right job.
+          <span>Build your future.</span>
+        </h1>
+
+        <p>
+          JobNest connects talented job seekers with employers.
+          Discover opportunities, apply for jobs and take the next step
+          in your career.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#jobs" class="btn btn-primary">
+            Explore Jobs
+          </a>
+
+          <button type="button" class="btn btn-outline" id="heroEmployer">
+            Hire Talent
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-card">
+          <span class="hero-card-icon">💼</span>
+          <h3>Your career journey starts here</h3>
+          <p>Connect with opportunities that match your skills.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats">
+      <div class="stat-item">
+        <h2>Find</h2>
+        <p>New Opportunities</p>
+      </div>
+
+      <div class="stat-item">
+        <h2>Apply</h2>
+        <p>With Confidence</p>
+      </div>
+
+      <div class="stat-item">
+        <h2>Connect</h2>
+        <p>With Employers</p>
+      </div>
+    </section>
+
+    <section class="jobs-section" id="jobs">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">CAREER OPPORTUNITIES</span>
+          <h2>Explore Available Jobs</h2>
+          <p>Find opportunities that match your skills and interests.</p>
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-primary"
+          id="postJobBtn"
+          hidden
+        >
+          Post a Job
+        </button>
+      </div>
+
+      <div class="search-panel">
+        <div class="search-field">
+          <label for="searchInput">Job title or keyword</label>
+          <input
+            type="search"
+            id="searchInput"
+            placeholder="e.g. Frontend Developer"
+          >
+        </div>
+
+        <div class="search-field">
+          <label for="locationFilter">Location</label>
+          <input
+            type="text"
+            id="locationFilter"
+            placeholder="e.g. Lagos"
+          >
+        </div>
+
+        <div class="search-field">
+          <label for="typeFilter">Job type</label>
+          <select id="typeFilter">
+            <option value="">All Job Types</option>
+            <option value="Full-time">Full-time</option>
+            <option value="Part-time">Part-time</option>
+            <option value="Contract">Contract</option>
+            <option value="Internship">Internship</option>
+            <option value="Remote">Remote</option>
+          </select>
+        </div>
+
+        <button type="button" class="btn btn-primary" id="searchBtn">
+          Search
+        </button>
+      </div>
+
+      <div class="jobs-toolbar">
+        <p id="jobCount">Loading available jobs...</p>
+
+        <div class="sort-field">
+          <label for="sortJobs">Sort by:</label>
+          <select id="sortJobs">
+            <option value="newest">Newest</option>
+            <option value="oldest">Oldest</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="job-grid" id="jobGrid"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <h3>No jobs found</h3>
+        <p>Try changing your search or filters.</p>
+
+        <button type="button" class="btn btn-outline" id="clearFilters">
+          Clear Filters
+        </button>
+      </div>
+    </section>
+
+    <section class="how-section" id="how-it-works">
+      <div class="section-heading centered">
+        <span class="eyebrow">SIMPLE AND EFFECTIVE</span>
+        <h2>How JobNest Works</h2>
+        <p>
+          Whether you are looking for a job or searching for talent,
+          getting started is simple.
+        </p>
+      </div>
+
+      <div class="how-grid">
+        <article class="how-card">
+          <div class="how-icon">👤</div>
+          <h3>For Job Seekers</h3>
+          <p>
+            Create an account, explore available jobs, upload your CV
+            and submit applications.
+          </p>
+
+          <button
+            type="button"
+            class="btn btn-primary"
+            id="seekerRegister"
+          >
+            Find a Job
+          </button>
+        </article>
+
+        <article class="how-card">
+          <div class="how-icon">🏢</div>
+          <h3>For Employers</h3>
+          <p>
+            Register your company, publish job opportunities and
+            review applications from qualified candidates.
+          </p>
+
+          <button
+            type="button"
+            class="btn btn-outline"
+            id="employerRegister"
+          >
+            Hire Talent
+          </button>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-brand">
+      <a href="#" class="brand">
+        <span class="brand-mark">JB</span>
+        <span>JobNest</span>
+      </a>
+
+      <p>Connecting people with opportunities.</p>
+    </div>
+
+    <p class="copyright">
+      &copy; <span id="year"></span> JobNest. All rights reserved.
+    </p>
+  </footer>
+
+  <div
+    class="modal-backdrop"
+    id="modalBackdrop"
+    hidden
+  >
+    <section
+      class="modal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modalTitle"
+      aria-describedby="modalIntro"
+    >
+      <button
+        type="button"
+        class="modal-close"
+        id="closeModal"
+        aria-label="Close dialog"
+      >
+        &times;
+      </button>
+
+      <div class="modal-heading">
+        <span class="eyebrow">JobNest ACCOUNT</span>
+        <h2 id="modalTitle">Welcome to JobNest</h2>
+        <p id="modalIntro">
+          Access your account to continue.
+        </p>
+      </div>
+
+      
+      <div id="modalContent"></div>
+
+      <div class="modal-switch" id="modalSwitch"></div>
+    </section>
+  </div>
+
+  <div
+    class="toast"
+    id="toast"
+    role="status"
+    aria-live="polite"
+  ></div>
+
+  <script src="script.js" defer></script>
+
+</body>
+</html>
