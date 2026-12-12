@@ -13,7 +13,7 @@ const {
 const {
   protect,
   authorizeRoles
-} = require("../Middleware/authMiddleware");
+} = require("../middleware/authMiddleware");
 
 router.get("/", getJobs);
 
